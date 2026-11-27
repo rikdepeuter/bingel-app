@@ -6,7 +6,7 @@ Een eenvoudige Android-app rond [Bingel](https://www.bingel.be), voor de kindere
 - Geen adresbalk; enkel Bingel (en de inlogdiensten die Bingel gebruikt) is toegelaten.
   Andere links worden geblokkeerd met een melding.
 - Terug-knop gaat terug in Bingel; op de eerste pagina twee keer drukken om af te sluiten.
-- Login blijft bewaard, uploads en downloads werken, staand en liggend.
+- Login blijft bewaard, uploads en downloads werken, altijd liggend (beide richtingen).
 
 ## Bouwen
 
