@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bingel</string>
+
+    <string name="blocked_title">Dat mag niet</string>
+    <string name="blocked_message">Deze pagina hoort niet bij Bingel. In deze app kun je alleen Bingel gebruiken.</string>
+    <string name="ok">Oké</string>
+
+    <string name="error_title">Geen verbinding</string>
+    <string name="error_message">Bingel kan nu niet geladen worden. Kijk of de wifi aan staat.</string>
+    <string name="retry">Opnieuw proberen</string>
+
+    <string name="press_back_again">Druk nog eens op terug om af te sluiten</string>
+
+    <string name="download_started">Download gestart: %1$s</string>
+    <string name="download_failed">Downloaden lukte niet</string>
+    <string name="no_file_picker">Er is geen app om een bestand te kiezen</string>
+</resources>

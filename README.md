@@ -10,8 +10,8 @@ Een eenvoudige Android-app rond [Bingel](https://www.bingel.be), voor de kindere
 
 ## Bouwen
 
-Vereist JDK 17+ (`JAVA_HOME`) en de Android SDK (`ANDROID_HOME`, met `platforms;android-36`
-en `build-tools;36.0.0`).
+Vereist JDK 17+ (`JAVA_HOME`) en de Android SDK (`ANDROID_HOME`) met `platforms;android-37.0`.
+Ontbrekende build-tools haalt Gradle zelf op.
 
 ```
 ./gradlew assembleDebug        # app/build/outputs/apk/debug/app-debug.apk
